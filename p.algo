@@ -1,0 +1,25 @@
+ALGORITHM sum()
+VAR
+    n1=0
+    n2=0
+    sum=0
+    set1=()
+    set2=()
+BEGIN
+    FOR i=1 FROM 0 TO n1 STEP step 1 DO
+        notfound=true
+        FOR j=1 FROM 0 TO n2 STEP step 1 DO
+            IF (SET1[i]=set2[j]) THEN
+                notfound=false
+                BREAK
+            END_IF
+        END_FOR
+        IF (notfound=true) THEN
+            sum=sum+SET1[i] 
+        END_IF
+
+    END_FOR
+    RETURN sum
+        
+
+END
